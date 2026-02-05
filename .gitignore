@@ -1,0 +1,57 @@
+# =========================
+# Go build outputs
+# =========================
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+dist/
+
+# =========================
+# Go workspace / modules
+# =========================
+vendor/
+go.work
+go.work.sum
+go.mod
+go.sum
+
+
+# =========================
+# IDE / Editor files
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Generated metrics files (VERY IMPORTANT)
+# =========================
+metrics_data/
+*.json
+
+# =========================
+# Config secrets
+# =========================
+config.json
+
+Reciever.go
+Sender.go
+
+# Optional: keep a template config
+!config.example.json
